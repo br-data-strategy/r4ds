@@ -12,9 +12,9 @@ This 10-week training program uses *R for Data Science (2e)* to build practical 
 
 ## Schedule & Key Dates
 
-**Start date:** May 18, 2026
+**Start date:** January 19, 2027
 
-**End date / Showcase:** July 23, 2026
+**End date / Showcase:** March 25, 2027
 
 ### Weekly breakdown:
 
