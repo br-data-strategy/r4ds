@@ -18,7 +18,7 @@ This 10-week training program uses *R for Data Science (2e)* to build practical 
 
 ### Weekly breakdown:
 
-Students are expected to read Chapters 1-20 of the book and complete only the following exercises (section: exercise number):
+Students are expected to read Chapters 1-19 of the book and complete only the following exercises (section: exercise number):
 
 -   **Week 1 (Jan 18–24): Chapter 1 — Data Visualization - Workshop: Getting Started**
 
@@ -30,41 +30,40 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
 
     -   1.6.1: 1-2
 
--   **Week 2 (Jan 25–31): Chapters 2–3 — Workflow & Transformation**
+-   **Week 2 (Jan 25–31): Chapters 2–3 — Workflow: Basics &  Data Transformation**
 
     -   2.5: 1-3
 
     -   3.2.5: 1-3
 
-    -   3.5.7: 1-3
+    -   3.5.7: 1-4
 
--   **Week 3 (Feb 1-7): Chapter 4 — Scripts & Foundations — *Group Review #1***
+-   **Week 3 (Feb 1-7): Chapter 4-8 — Scripts & Foundations — *Group Review #1***
 
     -   4.6: 1
-
     -   Read Chapters 5-8 (no exercises)
+    -   Supplemental reading: [Wickham, H. . (2014). Tidy Data. Journal of Statistical Software, 59(10), 1–23.](https://www.jstatsoft.org/article/view/v059i10)
 
--   **Week 4 (Feb 8-14): Chapter 9 — Wrangling (part 1)**
+-   **Week 4 (Feb 8-14): Chapter 9 — Visualize: Layers**
 
-    -   9.2.1: 1-4
+    -  9.2.1: 1-4
+    -  9.3.1: 1-3
+    -  9.4.1: 1-5
+    -  9.6.1: 1-5
 
-    -   9.3.1: 1-3
+-   **Week 5 (Feb 15-21): Chapter 10 — Exploratory Data Analysis**
 
--   **Week 5 (Feb 15-21): Chapter 9 — Wrangling (part 2)**
+    -  10.3.3: 1-2
+    -  10.4.1: 1-3
 
-    -   9.4.1: 1-5
-
-    -   9.6.1: 1-3
-
--   **Week 6 (Feb 22-28): Chapters 10–11 — Tibbles & Import — *Group Review #2***
-
-    -   10.4.1: 1-2
+-   **Week 6 (Feb 22-28): Chapters 11 — Communication — *Group Review #2***
 
     -   11.2.1: 1-2
-
+    -   11.3.1: 1-2
+    -   11.5.1: 1-2
     -   11.6.1: 1-2
 
--   **Week 7 (Mar 1-7): Chapters 12–13 — Tidy & Relational Data**
+-   **Week 7 (Mar 1-7): Chapters 12–13 — Transform: Logical Vectors & Numbers**
 
     -   12.3.4: 1-2
 
@@ -74,13 +73,11 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
 
     -   13.4.8: 1-4
 
--   **Week 8 (Mar 8-14): Chapters 14–15 — Strings & Factors**
+-   **Week 8 (Mar 8-14): Chapters 14–15 — Transform: Strings & Regular Expressions**
 
-    -   14.3.4: 2-3
+    -   14.3.4: 1-3
 
-    -   15.6.4: 1
-
--   **Week 9 (Mar 15-21): Chapters 16–17 & 20 — Dates/Times & Model basics**
+-   **Week 9 (Mar 15-21): Chapters 16–17 & 20 — Transform: Factors, Dates, Missing Data, Joins & Spreadsheets**
 
     -   16.4.1: 1-3
 
