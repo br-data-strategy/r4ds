@@ -94,7 +94,7 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
 -   **Introductory Workshop**
     - Week 1 (Jan 19, 1-4pm, in person): Getting started with R, RStudio, and Github 
 -   **Group Review Sessions:**
-    - Week 3 (Feb 12, 10am-12pm, remote)
+    - Week 4 (Feb 12, 10am-12pm, remote)
         - Student presentations: Data visualization
         - Introduction to Quarto
     - Week 6 (Feb 26, 10am-12pm, remote)
