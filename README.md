@@ -31,16 +31,16 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
     - 3.2.5: 1-3
     - 3.5.7: 1-4
 
-- **Week 3 (Feb 1-7): Chapter 4-8 — Scripts & Foundations — *Group Review #1***
+- **Week 3 (Feb 1-7): Chapter 4-8 — Scripts & Foundations**
     - 4.6: 1
     - Read Chapters 5-8 (no exercises)
     - Supplemental reading: [Wickham, H. . (2014). Tidy Data. Journal of Statistical Software, 59(10), 1–23.](https://www.jstatsoft.org/article/view/v059i10)
 
-- **Week 4 (Feb 8-14): Chapter 9 — Visualize: Layers**
-    - 9.2.1: 1-4
+- **Week 4 (Feb 8-14): Chapter 9 — Visualize: Layers — *Group Review #1***
+    - 9.2.1: 1-3
     - 9.3.1: 1-3
     - 9.4.1: 1-5
-    - 9.6.1: 1-5
+    - 9.6.1: 1-3
 
 - **Week 5 (Feb 15-21): Chapter 10 — Exploratory Data Analysis**
     - 10.3.3: 1-2
@@ -94,7 +94,7 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
 -   **Introductory Workshop**
     - Week 1 (Jan 19, 1-4pm, in person): Getting started with R, RStudio, and Github 
 -   **Group Review Sessions:**
-    - Week 3 (Feb 5, 10am-12pm, remote)
+    - Week 3 (Feb 12, 10am-12pm, remote)
         - Student presentations: Data visualization
         - Introduction to Quarto
     - Week 6 (Feb 26, 10am-12pm, remote)
