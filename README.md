@@ -1,6 +1,6 @@
 # BakerRipley Data Science Training Program: Introduction to R
 
-<img src="https://r4ds.hadley.nz/cover.jpg" alt="R4DS 2nd Ed." align="right" width="30%"/>
+<a href="https://r4ds.hadley.nz"> <img src="https://r4ds.hadley.nz/cover.jpg" alt="R4DS 2nd Ed." align="right" width="30%"/> </a>
 
 **Instructor:** Jorge Martinez, Director of Data Strategy
 
