@@ -1,14 +1,17 @@
 # BakerRipley Data Science Training Program: Introduction to R
 
-+-------------------------------------------------------------------------------------+---------------------------------------------------+
-|                                                                                     |                                                   |
-+=====================================================================================+===================================================+
-| **Instructor:** Jorge Martinez, Director of Data Strategy                           | ![R4DS 2nd Ed.](https://r4ds.hadley.nz/cover.jpg) |
-|                                                                                     |                                                   |
-| **Assistant:** Charlotte Hirsch, Data Analyst III; Erika Lyles, Data Analyst II     |                                                   |
-|                                                                                     |                                                   |
-| **Book:** [*R for Data Science (2nd Ed.)* — Wickham et al.](https://r4ds.hadley.nz) |                                                   |
-+-------------------------------------------------------------------------------------+---------------------------------------------------+
+``` HTML
+<table border="0">
+ <tr>
+    <td>
+    **Instructor:** Jorge Martinez, Director of Data Strategy
+    **Assistant:** Charlotte Hirsch, Data Analyst III; Erika Lyles, Data Analyst II
+    **Book:** [*R for Data Science (2nd Ed.)* — Wickham et al.](https://r4ds.hadley.nz)
+    </td>
+    <td>![R4DS 2nd Ed.](https://r4ds.hadley.nz/cover.jpg)</td>
+ </tr>
+</table>
+```
 
 ## Introduction
 
