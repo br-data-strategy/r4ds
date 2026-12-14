@@ -1,6 +1,5 @@
 # BakerRipley Data Science Training Program: Introduction to R
 
-``` HTML
 <table border="0">
  <tr>
     <td>
@@ -11,7 +10,6 @@
     <td>![R4DS 2nd Ed.](https://r4ds.hadley.nz/cover.jpg)</td>
  </tr>
 </table>
-```
 
 ## Introduction
 
