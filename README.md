@@ -73,7 +73,7 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
 
 - Spend \~3–4 hours per week on readings and exercises.
 - Complete each week's exercises by the end of the week on Fridays by 5pm.
-- Participate in three group review sessions.
+- Participate in introduction workshop and three group review sessions.
 - Document code and include brief comments explaining decisions.
 
 ## Submission Options
@@ -100,7 +100,7 @@ Students are expected to read Chapters 1-20 of the book and complete only the fo
 ## Resources
 
 - R for Data Science (2e) — <https://r4ds.hadley.nz>
-- R and RStudio setup instructions in `setup-instructions.md`.
+- R and RStudio setup instructions in `installation.md`.
 
 ## Final Reflection
 
